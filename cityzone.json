@@ -1,0 +1,46 @@
+{
+  "zoneName": "North Zone",
+  "hubs": [
+    {
+      "hubName": "Central Hub",
+      "transportUnits": [
+        {
+          "type": "Bus",
+          "fuelConsumed": 10.0,
+          "passengerCount": 50,
+          "resourceID": "T1",
+          "location": "Zone A",
+          "status": "On Time"
+        },
+        {
+          "type": "Train",
+          "fuelConsumed": 20.0,
+          "passengerCount": 120,
+          "resourceID": "T2",
+          "location": "Zone B",
+          "status": "Rerouted"
+        }
+      ]
+    }
+  ],
+  "powerStations": [
+    {
+      "energyOutput": 1000.0,
+      "hasOutage": true,
+      "energyRatePerUnit": 2.5,
+      "resourceID": "P001",
+      "location": "Grid A",
+      "status": "Online"
+    }
+  ],
+  "emergencyServices": [
+    {
+      "serviceType": "Fire",
+      "responseTime": 5,
+      "onDuty": true,
+      "resourceID": "E001",
+      "location": "Zone 1",
+      "status": "Ready"
+    }
+  ]
+}

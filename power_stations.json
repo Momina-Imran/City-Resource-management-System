@@ -1,0 +1,42 @@
+[
+  {
+    "energyOutput": 1000.0,
+    "hasOutage": true,
+    "energyRatePerUnit": 2.5,
+    "resourceID": "P001",
+    "location": "Grid A",
+    "status": "Online"
+  },
+  {
+    "energyOutput": 1500.0,
+    "hasOutage": false,
+    "energyRatePerUnit": 3.0,
+    "resourceID": "PS2",
+    "location": "Zone B",
+    "status": "Online"
+  },
+  {
+    "energyOutput": 1500.0,
+    "hasOutage": false,
+    "energyRatePerUnit": 2.5,
+    "resourceID": "ps3",
+    "location": "isl",
+    "status": "Online"
+  },
+  {
+    "energyOutput": 677.0,
+    "hasOutage": false,
+    "energyRatePerUnit": 2.5,
+    "resourceID": "3ddddd",
+    "location": "fgd",
+    "status": "Online"
+  },
+  {
+    "energyOutput": 5.5,
+    "hasOutage": true,
+    "energyRatePerUnit": 5.5,
+    "resourceID": "636",
+    "location": "rwp",
+    "status": "offline"
+  }
+]

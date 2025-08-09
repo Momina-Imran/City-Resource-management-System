@@ -1,0 +1,26 @@
+[
+  {
+    "serviceType": "Fire",
+    "responseTime": 5,
+    "onDuty": true,
+    "resourceID": "E001",
+    "location": "Zone 1",
+    "status": "Ready"
+  },
+  {
+    "serviceType": "police",
+    "responseTime": 5,
+    "onDuty": true,
+    "resourceID": "e002",
+    "location": "isl",
+    "status": "Ready"
+  },
+  {
+    "serviceType": "fire",
+    "responseTime": 799,
+    "onDuty": false,
+    "resourceID": "H791",
+    "location": "zone2",
+    "status": "active"
+  }
+]

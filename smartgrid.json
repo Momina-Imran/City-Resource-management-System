@@ -1,0 +1,44 @@
+{
+  "powerStations": [
+    {
+      "energyOutput": 1000.0,
+      "hasOutage": true,
+      "energyRatePerUnit": 2.5,
+      "resourceID": "P001",
+      "location": "Grid A",
+      "status": "Online"
+    }
+  ],
+  "consumers": [
+    {
+      "consumerID": "C001",
+      "type": "Household",
+      "location": "Sector 9",
+      "energyConsumed": 150.0
+    },
+    {
+      "consumerID": "C002",
+      "type": "Industry",
+      "location": "Sector 5",
+      "energyConsumed": 600.0
+    }
+  ],
+  "consumerConnections": {
+    "Consumer{ID\u003d\u0027C001\u0027, Type\u003d\u0027Household\u0027, Location\u003d\u0027Sector 9\u0027, EnergyConsumed\u003d150.0}": {
+      "energyOutput": 1000.0,
+      "hasOutage": true,
+      "energyRatePerUnit": 2.5,
+      "resourceID": "P001",
+      "location": "Grid A",
+      "status": "Online"
+    },
+    "Consumer{ID\u003d\u0027C002\u0027, Type\u003d\u0027Industry\u0027, Location\u003d\u0027Sector 5\u0027, EnergyConsumed\u003d600.0}": {
+      "energyOutput": 1000.0,
+      "hasOutage": true,
+      "energyRatePerUnit": 2.5,
+      "resourceID": "P001",
+      "location": "Grid A",
+      "status": "Online"
+    }
+  }
+}

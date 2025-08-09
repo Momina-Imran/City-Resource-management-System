@@ -1,0 +1,20 @@
+[
+  {
+    "consumerID": "C001",
+    "type": "Household",
+    "location": "Sector 9",
+    "energyConsumed": 0.0
+  },
+  {
+    "consumerID": "C002",
+    "type": "Industry",
+    "location": "Sector 5",
+    "energyConsumed": 0.0
+  },
+  {
+    "consumerID": "c001",
+    "type": "household",
+    "location": "isl",
+    "energyConsumed": 140.0
+  }
+]
